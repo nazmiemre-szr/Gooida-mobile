@@ -1,0 +1,6 @@
+{
+  "name": "gooida",
+  "description": "Local business directory dashboard for hotels, cars, houses, jobs, items, and services, featuring advanced filters, admin panel, messaging, and secured updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
